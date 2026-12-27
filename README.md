@@ -1,5 +1,10 @@
-# Conactivy Business Center, Phase 2 (design)
+# Conactivy, Business Center, phase 2 (clickable prototype)
 
-45 new phone screens (`screens/`): extended statistics, occupancy and heatmaps, highlights, story analytics, national ranking, score breakdown, challenges and retention, employee management.
+A static website, no build step. `index.html` lists every screen by journey row; `screens/` has one page per screen and buttons link to the next screen. `thumbs/` and `assets/` hold previews and placeholder photos. `source/` has the original design pages from the canvas.
 
-`updated-phase-1-screens/` holds the 12 Phase 1 screens that gained entry-point links (some link on to Phase 3 screens). Design only, with sample data.
+Phases link to each other and to the main app site (https://takimahmed.github.io/conactivy/), so the full flow can be followed across sites.
+
+## Put it online
+Settings, Pages, Deploy from a branch, `main`, folder `/ (root)`. The site is then at https://takimahmed.github.io/conactivy-phase-02/
+
+Names, prices and photos are sample content. Inputs, toggles and payments do nothing. Fonts load from Google Fonts.
